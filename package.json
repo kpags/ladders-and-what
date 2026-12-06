@@ -5,10 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host",
-    "server": "node server/authoritative.js",
+    "server": "node --env-file-if-exists=.env server/authoritative.js",
     "test": "node --test",
     "build": "vite build",
     "preview": "vite preview"
+  },
+  "engines": {
+    "node": ">=22.9.0"
   },
   "dependencies": {
     "@vitejs/plugin-vue": "^5.2.4",

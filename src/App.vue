@@ -673,7 +673,7 @@ function kickPlayer(playerId) {
 function socketUrl() {
   if (import.meta.env.VITE_WS_URL) return import.meta.env.VITE_WS_URL
   const protocol = location.protocol === 'https:' ? 'wss:' : 'ws:'
-  return `${protocol}//${location.hostname}:8787`
+  return `${protocol}//${location.host}/ws`
 }
 
 function eventRemaining(event) {
